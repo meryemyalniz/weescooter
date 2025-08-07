@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wee Scooter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- AOS CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+   <header class="header">
+    <img src="images/white-logo.png" alt="Logo" />
+    <nav class="navbar">
+      <a href="#home">Ana Sayfa </a>
+      <a href="#features">Özellikler </a>
+      <a href="#about">Hakkında </a>
+      <a href="#usage">Kullanım </a>
+      <a href="#reviews"> Yorumlar </a>
+      <a href="#contract"> Sözleşme </a>
+      <a href="#contact">İletişim </a>
+    </nav>
+
+<div class="header-icons">
+    <div class="message-button" id="open-message-form">
+ <i class="bi bi-envelope-paper"></i>
+</div>
+
+
+    <div class="menu-toggle" id="menu-toggle" >
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+</div>
+
+<div class="message-form-wrapper" id="message-form">
+  <form class="message-form-inner">
+    <input type="text" placeholder="Full Name" required />
+    <input type="email" placeholder="Email Address" required />
+    <input type="tel" placeholder="Contact Number" required />
+    <input type="text" placeholder="Subject" required />
+    <textarea placeholder="Message" required></textarea>
+    <button type="submit">Submit &gt;</button>
+  </form>
+</div>
+
+
+  
+
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h3 class="menu-title pseudo-link">NIWAX MENU</h3>
+
+      <span class="close-btn" id="close-btn">×</span>
+    </div>
+    <a href="#home">Ana Sayfa</a>
+    <a href="#features">Özellikler</a>
+    <a href="#about">Hakkında</a>
+    <a href="#usage">Kullanım</a>
+    <a href="#reviews">Yorumlar</a>
+    <a href="#contract">Sözleşme</a>
+    <a href="#contact">İletişim</a>
+  </div>
+
+  <div id="overlay"></div>
+
+    
+
+    <section class="hero" id="home">
+      <div class="hero-content" data-aos="fade-up">
+        <h1>
+          <span
+            >Wee Scooter ile şehirde gezmek artık çok daha eğlenceli ve
+            kolay!</span
+          >
+        </h1>
+        <a href="#features" class="cta-btn">Hemen Başlayın!</a>
+      </div>
+
+      <div class="hero-image" data-aos="fade-up" data-aos-delay="200">
+        <img
+          src="images/images-removebg-preview (1).png"
+          alt=""
+          class="extra-image"
+        />
+        <img src="images/image-1-removebg-preview.png" alt="Scooter" />
+      </div>
+    </section>
+
+    <!-- /*özellikler başlangıç*/ -->
+
+    <section id="features" class="features-section">
+      <h2>
+        <strong><u> WeeScooter Sundukları </u></strong>
+      </h2>
+
+      <div class="features-grid">
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="0">
+          <img
+            src="images/depositphotos_392619698-stock-illustration-scooter-vector-illustration-isolated-white.jpg"
+            alt="Motor"
+            class="feature-img"
+          />
+          <h3>Turbo Hız</h3>
+          <p>
+            350W-500W motor gücü sayesinde istediğiniz hızda, istediğiniz yerde
+            özgürce sürün.
+          </p>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="100">
+          <img
+            src="images/depositphotos_392619698-stock-illustration-scooter-vector-illustration-isolated-white.jpg"
+            alt="Motor"
+            class="feature-img"
+          />
+          <h3>Uzun Menzi</h3>
+          <p>
+            Tek şarjla 24 km’den 80 km’ye kadar kesintisiz yolculuk
+            yapabilirsiniz.
+          </p>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="200">
+          <img
+            src="images/depositphotos_392619698-stock-illustration-scooter-vector-illustration-isolated-white.jpg"
+            alt="Motor"
+            class="feature-img"
+          />
+          <h3>Güçlü Taşıma</h3>
+          <p>
+            120 kg’a kadar taşıma kapasitesiyle hem hafif hem güçlü bir yol
+            arkadaşı.
+          </p>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="300">
+          <img
+            src="images/depositphotos_392619698-stock-illustration-scooter-vector-illustration-isolated-white.jpg"
+            alt="Motor"
+            class="feature-img"
+          />
+          <h3>Yumuşak Sürüş</h3>
+          <p>
+            10 inç tüplü lastikler sayesinde hem dayanıklı hem pürüzsüz sürüş
+            deneyimi.
+          </p>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="400">
+          <img
+            src="images/depositphotos_392619698-stock-illustration-scooter-vector-illustration-isolated-white.jpg"
+            alt="Motor"
+            class="feature-img"
+          />
+          <h3>Disk Fren</h3>
+          <p>Ön ve arka mekanik disk frenlerle her koşulda güvenle durun.</p>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="500">
+          <img
+            src="images/depositphotos_392619698-stock-illustration-scooter-vector-illustration-isolated-white.jpg"
+            alt="Motor"
+            class="feature-img"
+          />
+          <h3>Çift Yaylı Sistem</h3>
+          <p>
+            Ön çift yaylı amortisörler sayesinde zorlu yollarda bile rahat
+            sürüş.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="more-features-container"
+        data-aos="fade-up"
+        data-aos-delay="600"
+      >
+        <span>WeeScooter <strong> hakkında</strong> daha fazlası</span>
+        <button id="show-more-btn" class="cta-btn">Tıklayınız</button>
+      </div>
+    </section>
+
+    <!-- /*özellikler bitiş*/ -->
+
+    <!-- /*hakkında başlangıç*/ -->
+
+    <section id="about" class="about-section">
+      <div class="about-content">
+        <div class="about-text">
+          <h2><u>WeeScooter Hakkında</u></h2>
+          <p>
+            Wee Scooter, Türkiye merkezli bir elektrikli scooter kiralama
+            platformudur. Kullanıcılar, mobil uygulama aracılığıyla şehir içinde
+            pratik, hızlı ve çevre dostu bir şekilde ulaşım sağlayabilir.
+            Özellikle büyük şehirlerde kısa mesafeli yolculuklar için etkili bir
+            çözüm sunan platform, WES İleri Teknoloji A.Ş. tarafından
+            geliştirilmekte ve yönetilmektedir. Android ve iOS üzerinden
+            erişilebilen uygulama sayesinde kullanıcılar, harita üzerinden uygun
+            scooter’ları bulabilir, QR kod ile kolayca kiralayabilir ve
+            sürüşlerini dijital olarak takip edebilirler.
+          </p>
+          <p>
+            Wee Scooter, şehir yaşamında alternatif ulaşım arayanlar için
+            çevreci ve yenilikçi bir seçenek sunar. Bazı kullanıcılar
+            uygulamayla ilgili ücretlendirme veya teknik destek konularında
+            sorunlar bildirse de, sistem genel olarak hızlı ve verimli bir
+            deneyim sağlamaktadır. Geniş kullanıcı kitlesi, sade arayüzü ve
+            yaygın erişim ağı ile Wee Scooter, mikro mobilite alanında
+            Türkiye'nin öncü markalarından biri olmayı sürdürmektedir.
+          </p>
+        </div>
+
+        <div class="about-images">
+          <img
+            src="images/1064ce48ed2ad683-removebg-preview.png"
+            alt="WeeScooter Görsel 1"
+          />
+          <img
+            src="images/images-removebg-preview (1).png"
+            alt="WeeScooter Görsel 2"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- /*hakkında bitiş*/ -->
+
+    <!-- /*kullanım başlangıç*/ -->
+
+    <section id="usage" class="usage-section">
+      <div class="usage-content">
+        <h2>WeeScooter nasıl kullanılır?</h2>
+        <p>
+          WeeScooter uygulamasını indirin, kaydolun ve başlamak için kolay
+          adımları izleyin.
+        </p>
+
+        <div class="usage-wrapper">
+          <div class="usage-steps" id="usageSteps">
+            <div class="usage-box">
+              <img src="images/300x0w (1).jpg" alt="Uygulama Harita" />
+            </div>
+            <div class="usage-box">
+              <img src="images/300x0w (2).jpg" alt="Uygulama Harita" />
+            </div>
+            <div class="usage-box">
+              <img src="images/300x0w (4).jpg" alt="Uygulama Harita" />
+            </div>
+            <div class="usage-box">
+              <img src="images/unnamed.webp" alt="Uygulama Harita" />
+            </div>
+            <div class="usage-box">
+              <img src="images/300x0w.jpg" alt="Uygulama Harita" />
+            </div>
+            <div class="usage-box">
+              <img src="images/300x0w.jpg(5).jpg" alt="Uygulama Harita" />
+            </div>
+          </div>
+
+          <div class="playstore-link">
+            <a
+              href="https://play.google.com/store/apps/details?id=com.wee.weescooter"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="images/play store.png"
+                alt="Play Store"
+                class="playstore-icon"
+              />
+              Play Store’dan indir
+            </a>
+          </div>
+
+          <!-- Kaydırma ikonu -->
+          <div class="scroll-icon" onclick="scrollNext()">&gt;</div>
+        </div>
+      </div>
+    </section>
+    <!---Kullanım Bitiş-->
+
+    <!---->
+
+    <section class="bike-section">
+      <div class="bike-text">
+        <h2>Bisiklete binmek gibi<br />ama daha iyi...</h2>
+      </div>
+
+      <div class="bike-images">
+        <img src="images/dots-dg.png" alt="Dots" class="dots-img" />
+        <img
+          src="images/WeeScooter3.png"
+          alt="Scooter"
+          class="scooter-img"
+        />
+      </div>
+    </section>
+
+    <!---->
+
+    <!--Yorumlar Başlangıç-->
+
+    <section id="reviews" class="reviews-section">
+      <h2>Kullanıcı Yorumları</h2>
+
+      <form class="review-form" id="reviewForm" autocomplate="off">
+        <input
+          type="text"
+          id="userName"
+          placeholder="Adınız"
+          required
+          autocomplete="off"
+        />
+
+        <div class="star-rating">
+          <span class="star" data-value="1">&#9733;</span>
+          <span class="star" data-value="2">&#9733;</span>
+          <span class="star" data-value="3">&#9733;</span>
+          <span class="star" data-value="4">&#9733;</span>
+          <span class="star" data-value="5">&#9733;</span>
+        </div>
+
+        <textarea
+          id="userComment"
+          placeholder="Yorumunuzu yazın..."
+          required
+        ></textarea>
+        <button type="submit">Yorumu Gönder</button>
+      </form>
+
+      <div class="reviews-container" id="reviewsContainer"></div>
+    </section>
+
+    <!--Yorumlar Bitiş-->
+
+    <!--Sözleşme Başlangıç -->
+
+    <section id="contract" class="section-container">
+      <article class="agreement">
+        <h2 class="main-title">Kullanıcı Sözleşmesi</h2>
+        <p class="agreement-text">
+          1. TARAFLAR İşbu Kullanıcı Sözleşmesi ve ekleri (bundan sonra
+          “Sözleşme” olarak anılacaktır) Yenişehir Mah. Kardeşler Cad.
+          Cumhuriyet Teknokent No:7/2 SİVAS / MERKEZ / TÜRKİYE” adresinde mukim
+          “WES İleri Teknoloji Anonim Şirketi” (bundan böyle “WeeScooter” olarak
+          anılacaktır) ile işbu Sözleşme’de belirtilen koşullar dâhilinde
+          yararlanan kişiler (bundan sonra “KULLANICI” olarak anılacaktır) ile
+          karşılıklı olarak kabul edilerek yürürlüğe girmiştir. İşbu
+          Sözleşme’de; WeeScooter ve KULLANICI, ayrı ayrı “Taraf” ve birlikte
+          “Taraflar” olarak anılacaktır. İşbu Sözleşme, WEESCOOTER web sitesi
+          ve/veya mobil uygulamaları üzerinden sunulan kiralama Hizmetler’ine
+          (bundan sonra “Hizmetler” olarak anılacaktır) ilişkin koşulları ve
+          uygulamanın kullanılmasına ilişkin kuralları düzenlemektedir. İşbu
+          Sözleşme’de düzenlenen koşulların KULLANICI tarafından kabul
+          edilmemesi halinde, KULLANICI Hizmetlere erişemez ve Hizmetler’i
+          kullanamaz. KULLANICI tarafından uygulama üzerinden Hizmetler’e
+          erişilmesi ve/veya kullanıma başlanılması halinde, KULLANICI ve
+          WEESCOOTER arasında akdi bir ilişki oluşturan işbu Sözleşme’deki tüm
+          şart ve koşulların kabul edilmiş ve onaylanmış olduğu varsayılır. İşbu
+          Sözleşme, Taraflar arasında yapılan önceki sözleşmelerin ve
+          anlaşmaların yerine geçer. KULLANICI tarafından kronolojik sıra ile en
+          son onaylanan sözleşme bir önceki sözleşmeyi mülga eder. İşbu
+          Sözleşme’nin, web sitesi ve uygulama ziyaret edilmeden veya mobil
+          uygulama kullanılmaya başlanmadan önce WEESCOOTER web sitesi ve
+          uygulamasını veyahut mobil uygulamasını ziyaret eden ve/veya herhangi
+          bir şekilde kullanan KULLANICI tarafından dikkatlice okunması
+          gerekmektedir. LÜTFEN HİZMETLER’E ERİŞİM SAĞLAMADAN VE HİZMETLER’İ
+          KULLANMADAN ÖNCE BU HÜKÜMLERİ DİKKATLİCE OKUYUNUZ.
+        </p>
+        <p class="link-paragraph">
+          <a
+            href="https://weescooter.com.tr/kullanicisozlesmesiwee.pdf"
+            target="_blank"
+            class="colorful-link"
+          >
+            Sözleşmenin devamı için tıklayınız
+          </a>
+        </p>
+      </article>
+
+      <article class="privacy-policy">
+        <h2 class="main-title">Gizlilik Politikası</h2>
+
+        <h3 class="sub-title">Rutin Bilgi Toplama</h3>
+        <p class="policy-text">
+          westeknoloji.com, kullanıcıların kendisine www.westeknoloji.com adlı
+          web sitesi (WEESCOOTER) veya Mobil Uygulamaları üzerinden elektronik
+          ortamdan iletilen kişisel verileri üçüncü kişilerle, 6698 sayılı
+          Kişisel Verilerin Korunması Kanunu kapsamında paylaşmayacak,
+          satmayacak veya kullandırmayacaktır. WEESCOOTER olarak kişisel
+          gizlilik haklarınıza saygı duyuyor ve sitemizde geçirdiğiniz süre
+          zarfında bunu sağlamak için azami çaba sarf ediyoruz. Kişisel
+          bilgilerinizin güvenliği ile ilgili bazı önemli açıklamalar aşağıda
+          açıklanmış ve bilginize sunulmuştur. Bütün web siteleri, ziyaretçileri
+          hakkında basit bilgileri kaydederler. İstatistiksel amaçlı kaydedilen
+          bu bilgiler; ip adresiniz, internet servis sağlayıcınız, tarayıcınızın
+          özellikleri, işletim sisteminiz ve siteye giriş-çıkış sayfalarınız
+          gibi standart bilgilerdir. Bu bilgiler, kişisel olarak hiçbir
+          ziyaretçiyi belirli kişiler konumuna sokmaz, rutin yönetim ve bakım
+          işlemlerini gerçekleştirmek amacıyla kaydedilirler.
+        </p>
+
+        <h3 class="sub-title">Çerezler ve Web İşaretçileri</h3>
+        <p class="policy-text">
+          WEESCOOTER’da kullanılan bazı uygulamalar, gerekli olduğunda
+          kullanıcıya özel içerik sağlamak ve/veya kullanıcıya daha iyi hizmet
+          verebilmek için kullanıcı ayarları ve web geçmişi bilgilerini çerezler
+          kullanarak saklamaktadır. Ayrıca reklam ortakları ve üçüncü parti
+          uygulamalar, kullanışlı bilgiler sağlamak ve reklam göstermek amacıyla
+          kullanıcı bilgilerini çerezler, web işaretçileri veya scriptler
+          aracılığıyla kaydedebilirler. Bu durumda reklam servisleri ve üçüncü
+          parti uygulamalar, kullanıcı bilgilerini kendi sunucularında saklarlar
+          ve kendi gizlilik politikaları geçerlidir. Eğer kullanıcı bilgileri
+          toplanması hakkında şüpheleriniz varsa, tarayıcı ayarlarından
+          çerezleri devre dışı bırakma seçeneğinizin olduğunu hatırlatırız.
+        </p>
+
+        <h3 class="sub-title">Dış Bağlantılar</h3>
+        <p class="policy-text">
+          WEESCOOTER, kendi sayfalarından farklı internet adreslerine bağlantı
+          verebilmektedir. WEESCOOTER, link verdiği, banner tanıtımını yaptığı
+          sitelerin içeriklerinden veya gizlilik prensiplerinden sorumlu
+          değildir.
+        </p>
+
+        <h3 class="sub-title">İletişim Bilgileri</h3>
+        <p class="policy-text">
+          Wee Scooter’da uygulanan bu gizlilik politikası ile ilgili her türlü
+          soru, görüş ve düşüncelerinizi iletişim sayfasındaki iletişim
+          seçeneklerini kullanarak bize iletebilirsiniz.
+        </p>
+      </article>
+    </section>
+
+    <!--Sözleşme Bitiş -->
+
+    <!--İletişim Başlangıç -->
+    <section id="contact" class="contact-section">
+      <div
+        class="contact-container"
+        style="display: flex; gap: 30px; flex-wrap: wrap"
+      >
+        <!-- Sol Kısım -->
+        <div
+          class="contact-info"
+          style="
+            flex: 1;
+            background-color: #e6f7ff;
+            padding: 20px;
+            border-radius: 10px;
+          "
+        >
+          <h2>İletişim Bilgileri</h2>
+          <p>
+            <strong>Adres:</strong> Yenişehir Mah. Kardeşler Cad. Teknokent ARGE
+            No:7/2 Sivas
+          </p>
+          <p><strong>Telefon:</strong> 08503086781</p>
+          <p><strong>Email:</strong> info@westeknoloji.com</p>
+          <p><strong>Web:</strong> www.westeknoloji.com</p>
+        </div>
+
+        <!-- Sağ Kısım -->
+        <div class="contact-form" style="flex: 1">
+          <h2>İletişim Formu</h2>
+          <form id="contactForm">
+            <input
+              type="text"
+              id="name"
+              placeholder="Ad Soyad"
+              required
+            /><br /><br />
+            <input
+              type="email"
+              id="email"
+              placeholder="Email Adresi"
+              required
+            /><br /><br />
+            <input
+              type="tel"
+              id="phone"
+              placeholder="Telefon"
+              required
+            /><br /><br />
+            <select id="department" required>
+              <option value="">Departman Seçin</option>
+              <option>Görüş</option>
+              <option>Öneri</option>
+              <option>Şikayet</option>
+              <option>Diğer</option></select
+            ><br /><br />
+            <textarea
+              id="message"
+              placeholder="Size nasıl yardımcı olabiliriz?"
+              required
+            ></textarea
+            ><br /><br />
+            <button type="submit">Gönder</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+   <section class="contact-section">
+  <form id="contactForm" class="contact-form">
+    <input type="text" id="name" placeholder="İsim" required />
+    <input type="email" id="email" name="email" placeholder="Email Adresi" required />
+    <button type="submit" class="contact-btn">İletişim Kur</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <img src="images/256851.png" alt="Wee Scooter Logo" class="footer-logo" />
+  <p>© 2025. All Rights Reserved By <span class="clickable">Wee Scooter</span></p>
+
+  <div class="footer-line"></div>
+
+  <div class="footer-icons">
+    <img src="images/iyzico.png" alt="iyzico" />
+    <img src="images/mastercard.png" alt="Mastercard" />
+    <img src="images/visa.png" alt="Visa" />
+    <img src="images/fkjaşofkjafj.png" alt="Amex" />
+    <img src="images/troy.png" alt="Troy" />
+  </div>
+</footer>
+    </div>
+
+    <!--İletişim Bitiş  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
